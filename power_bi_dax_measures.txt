@@ -1,0 +1,19 @@
+Power BI DAX Measures
+
+Total Sales =
+SUM(sales_analysis_ready[sales])
+
+Total Orders =
+DISTINCTCOUNT(sales_analysis_ready[order_id])
+
+Total Customers =
+DISTINCTCOUNT(sales_analysis_ready[customer_id])
+
+Total Products =
+DISTINCTCOUNT(sales_analysis_ready[product_id])
+
+Average Order Value =
+DIVIDE([Total Sales], [Total Orders])
+
+Average Sales per Customer =
+DIVIDE([Total Sales], [Total Customers])
